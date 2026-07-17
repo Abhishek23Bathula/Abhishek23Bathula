@@ -1,12 +1,9 @@
-## Hi there 👋
+ **Hey there 👋**
+ 
+I'm Abhishek,a software enginner. 
 
+I am currently learning Data Science with gen Ai.
 
-**Abhishek23Bathula/Abhishek23Bathula** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My main tech stack is python,power BI, SQl, Machine learning, and Deep learning.
 
-Here are some ideas to get you started:
-
-- 🌱 I’m currently learning Data Science ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with Data Science ...
-- 📫 How to reach me: bathula555abhishek@gmail.com
 
